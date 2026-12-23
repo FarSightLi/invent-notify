@@ -1,0 +1,36 @@
+{
+  "mail": {
+    "smtp_host": "smtp.qq.com",
+    "smtp_port": 465,
+    "sender": "your-account@qq.com",
+    "auth_code": "",
+    "recipient": [
+      "your-account@qq.com"
+    ]
+  },
+  "thresholds": {
+    "cyb_ratio_low": 0.19,
+    "cyb_ratio_high": 0.34
+  },
+  "instruments": {
+    "cyb": {
+      "name": "创业板指",
+      "index_code": "399006",
+      "source": "sina",
+      "quote_code": "sz399006",
+      "etf": "159915"
+    },
+    "dividend": {
+      "name": "红利低波",
+      "index_code": "H30269",
+      "source": "csindex",
+      "quote_code": "H30269",
+      "etf": "512890"
+    }
+  },
+  "check_windows": [
+    ["09:30", "11:30"],
+    ["13:00", "15:00"]
+  ],
+  "notify_on_watch": false
+}
