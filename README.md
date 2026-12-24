@@ -49,7 +49,7 @@ cd ~/MyPrivate/invest
 ## 安装定时任务
 
 ```bash
-cp ~/MyPrivate/invest/com.lls.cyb-dividend-*.plist ~/Library/LaunchAgents/
+cp ~/MyPrivate/invest/invset-monitor/com.lls.cyb-dividend-*.plist ~/Library/LaunchAgents/
 launchctl load ~/Library/LaunchAgents/com.lls.cyb-dividend-monitor.plist
 launchctl load ~/Library/LaunchAgents/com.lls.cyb-dividend-summary.plist
 launchctl list | grep cyb-dividend
@@ -86,7 +86,7 @@ rm ~/Library/LaunchAgents/com.lls.cyb-dividend-*.plist
 
 ```bash
 # 今天有没有正常跑
-tail -20 ~/MyPrivate/invest/logs/strategy-$(date +%Y%m%d).log
+tail -20 ~/MyPrivate/invest/invset-monitor/logs/strategy-$(date +%Y%m%d).log
 
 # launchd 任务状态
 launchctl list | grep cyb-dividend
