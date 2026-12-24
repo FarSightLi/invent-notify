@@ -8,7 +8,7 @@
     <key>ProgramArguments</key>
     <array>
         <string>/opt/homebrew/bin/python3</string>
-        <string>/Users/lilongsheng/MyPrivate/invest/invset-monitor/strategy.py</string>
+        <string>/Users/lilongsheng/MyPrivate/invest/invest-monitor/strategy.py</string>
     </array>
 
     <key>WorkingDirectory</key>
@@ -32,9 +32,9 @@
     <false/>
 
     <key>StandardOutPath</key>
-    <string>/Users/lilongsheng/MyPrivate/invest/invset-monitor/logs/launchd.log</string>
+    <string>/Users/lilongsheng/MyPrivate/invest/invest-monitor/logs/launchd.log</string>
 
     <key>StandardErrorPath</key>
-    <string>/Users/lilongsheng/MyPrivate/invest/invset-monitor/logs/launchd.log</string>
+    <string>/Users/lilongsheng/MyPrivate/invest/invest-monitor/logs/launchd.log</string>
 </dict>
 </plist>
